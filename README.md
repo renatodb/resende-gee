@@ -40,5 +40,5 @@ Supervised classification of Resende municipality (Rio de Janeiro, Brazil) using
 
 ## Author
 
-Renato Dantas
+Renato Dantas Borges - 
 Geography | Geoprocessing | Remote Sensing | GIS
